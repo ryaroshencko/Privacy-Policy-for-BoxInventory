@@ -3,31 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Account and Data Deletion — BoxInventory</title>
+  <title>Data Deletion — BoxInventory</title>
 </head>
 <body>
   <main>
-    <h1>Account and Data Deletion Request — BoxInventory</h1>
+    <h1>Data Deletion — BoxInventory</h1>
     <p><strong>Application:</strong> BoxInventory</p>
     <p><strong>Developer:</strong> Roman Yaroshencko</p>
     <p><strong>Contact Email:</strong> <a href="mailto:RYaroshencko@gmail.com">RYaroshencko@gmail.com</a></p>
 
-    <h2>How to Request Deletion of Account-Associated Data</h2>
+    <h2>How Data Storage and Deletion Work</h2>
+    <p>BoxInventory does not upload or store user inventory data on developer-owned servers. All inventory records, photos, notes, locations, backups, and exports belong to the user and are stored locally on the user's device or in the user's own Google Drive / Google Sheets when optional sync or sharing features are used.</p>
+
+    <h2>How Users Can Delete Their Data</h2>
     <ol>
-      <li>Send an email to <a href="mailto:RYaroshencko@gmail.com?subject=BoxInventory%20Data%20Deletion%20Request">RYaroshencko@gmail.com</a> from the email address associated with your Google account, using the subject <strong>"BoxInventory Data Deletion Request"</strong>.</li>
-      <li>Include your Google account email address and specify whether you want assistance removing synchronized files or revoking access.</li>
-      <li>You can also revoke BoxInventory's access to your Google account directly at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> and delete synchronized files or Google Sheets in your Google Drive.</li>
+      <li><strong>Delete All Data button in app settings:</strong> Open BoxInventory settings and use the option to delete all app data. This removes active inventory data in the app while preserving backup files so you can restore from a backup or manage backup files separately.</li>
+      <li><strong>Backups, exported files, and device storage:</strong> Backup files are encrypted and cannot be read as plain text or viewed directly in a standard file viewer without decryption/restoration in the app. Backup files are retained when using the in-app delete option; to remove backups or remaining files completely, delete the backup/exported files manually, or clear all app data / uninstall BoxInventory in Android settings.</li>
+      <li><strong>Google Drive and Google Sheets:</strong> If you connected Google Drive or Google Sheets, delete the corresponding inventory files or spreadsheets directly in your Google Drive, and optionally revoke BoxInventory access at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>.</li>
+      <li><strong>Support inquiries:</strong> For questions about deleting data or backups, contact <a href="mailto:RYaroshencko@gmail.com">RYaroshencko@gmail.com</a> with the subject <strong>"BoxInventory Data Inquiry"</strong>. Because data is stored on your device or in your own Google account rather than developer servers, the developer cannot remotely wipe your device or private Google Drive.</li>
     </ol>
 
-    <h2>Data That Will Be Deleted or Retained</h2>
+    <h2>Data Deleted vs. Retained</h2>
     <ul>
-      <li><strong>Data that can be deleted:</strong> Inventory records, photos, notes, locations, and files stored or synchronized in your connected Google Drive or Google Sheets, as well as correspondence related to your deletion request once processed.</li>
-      <li><strong>Local and exported data:</strong> Data stored locally on your device, local backups, or exported files remain under your control on your device/storage until you delete them or uninstall/clear app data.</li>
-      <li><strong>Data retained where required:</strong> Information that must be retained to comply with applicable legal obligations or resolve disputes, if any.</li>
+      <li><strong>Deleted by the in-app reset/delete button:</strong> Active inventory records, items, containers, and associated working data inside BoxInventory.</li>
+      <li><strong>Preserved during in-app deletion:</strong> Encrypted backup files (backups are intentionally kept unless deleted separately by the user, and cannot be read directly outside the app's restore/decryption flow).</li>
+      <li><strong>User-managed external data:</strong> Exported files, shared copies, and files in Google Drive or Google Sheets remain until deleted by the user (note that Google Drive may retain deleted items in Trash until emptied).</li>
     </ul>
 
     <h2>Retention Period</h2>
-    <p>Deletion requests are processed within up to 30 days of verification, unless a longer retention period is required by applicable law.</p>
+    <p>Active data deleted via the in-app setting is removed immediately within the app, while encrypted backups remain until manually deleted by the user. Any support email correspondence is handled and closed promptly (typically within up to 30 days) once resolved.</p>
   </main>
 </body>
 </html>
